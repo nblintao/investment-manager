@@ -30,7 +30,9 @@ export const INIT_PERSONAL_CONFIG = {
         // Municipal bonds
         "VTEB": [
             "Fixed Income",
-            "F-US-BOND"
+            "F-US-BOND",
+            // Tax-exempt money market fund
+            "SWTXX"
         ],
         "VTI": [
             // US stocks
