@@ -24,7 +24,8 @@ export const INIT_PERSONAL_CONFIG = {
             "VEA",
             "SCHF",
             // Emerging market stocks
-            "IEMG"
+            "IEMG",
+            "VWO"
         ],
         // Municipal bonds
         "VTEB": [
